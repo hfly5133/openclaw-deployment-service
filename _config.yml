@@ -1,0 +1,21 @@
+title: OpenClaw Deployment Services
+description: Professional deployment services for OpenClaw AI assistant platform
+baseurl: ""
+url: "https://hfly5133.github.io/openclaw-deployment-service"
+github_username: hfly5133
+
+# Build settings
+markdown: kramdown
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-feed
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
